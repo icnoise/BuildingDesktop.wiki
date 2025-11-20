@@ -23,7 +23,7 @@ Let's build a computer, Ethan!
 
 먼저 마이크로센터에서 바로 살 수 있는 후보들부터 한 번에 보여줄게.
 
-1. 파워서플라이(PSU) – 9800X3D + RTX 5080 기준
+**1. 파워서플라이(PSU) – 9800X3D + RTX 5080 기준**
 
 Ryzen 7 9800X3D TDP: 120W
 
@@ -60,7 +60,7 @@ Seasonic CORE GX-850 80+ Gold Fully Modular
 
 세일 상황 봐서 RM850e / Seasonic CORE GX-850 중 더 싼 쪽 집어도 전혀 문제 없음
 
-2. 케이스 – ATX + 큰 3팬 5080 + 좋은 통풍
+**2. 케이스 – ATX + 큰 3팬 5080 + 좋은 통풍**
 
 지금 조합이 9800X3D(120W) + 360W급 GPU라서
 전면 메쉬 + 기본팬 여러 개 달린 에어플로우 케이스가 좋음.
@@ -101,7 +101,7 @@ Pop Air는 일반 미들타워, Pop XL은 좀 더 큰 버전
 
 다만 위의 Lancool 216/217보다 쿨링 성능은 살짝 뒤, 대신 감성 + 마감이 좋음
 
-3. CPU 쿨러 (필수!)
+**3. CPU 쿨러 (필수!)**
 
 중요: 9800X3D는 쿨러가 동봉되지 않은 박스야.
 꼭 따로 쿨러를 사야 함.
@@ -147,7 +147,7 @@ Lian Li Galahad II Trinity 360 / SL-INF 360
 
 혹은 4~8TB SATA HDD (저장용)
 
-케이스 팬
+**케이스 팬**
 
 Lancool 216/217, Pop Air, North 같은 케이스는 기본팬이 많아서
 별도 팬 추가 없이도 충분.
@@ -155,13 +155,13 @@ Lancool 216/217, Pop Air, North 같은 케이스는 기본팬이 많아서
 그래도 상단 배기팬 2개 정도 더 달고 싶으면,
 120/140mm PWM 팬 2개 정도 Micro Center에서 같이 가져와도 좋음.
 
-윈도우 라이선스
+**윈도우 라이선스**
 
 Micro Center에서 Windows 11 Home/Pro USB 패키지 팔고 있고,
 
 아니면 나중에 온라인으로 키만 사서 설치해도 됨.
 
-서지 프로텍터 / 멀티탭
+**서지 프로텍터 / 멀티탭**
 
 9800X3D + 5080 빌드니 서지 보호 있는 멀티탭 하나는 꼭 추천.
 
@@ -175,7 +175,7 @@ Micro Center에서 Windows 11 Home/Pro USB 패키지 팔고 있고,
 
 써멀구리스는 Noctua/Peerless 같은 쿨러에 기본 포함이라 따로 안 사도 대부분 OK.
 
-5. 실제로 내가 추천하는 “마이크로센터 풀 세트”
+**5. 실제로 내가 추천하는 “마이크로센터 풀 세트”**
 
 지금 네가 고른 부품 기준으로,
 Micro Center에서 이렇게 집어오면 딱 맞을 거야:
@@ -199,8 +199,7 @@ SSD: Samsung 990 PRO 2TB
 쿨러: Thermalright Peerless Assassin 120 SE ARGB
 (혹은 Noctua NH-D15 / Lian Li Galahad II 360)
 
-이 조합이면 1440p 165Hz 게이밍 + 작업까지 다 커버하는
-진짜 괴물 피시야 😄
+이 조합이면 1440p 165Hz 게이밍 + 작업까지 다 커버하는 진짜 괴물 피시야 😄
 
 
 
