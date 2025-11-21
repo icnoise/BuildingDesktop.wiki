@@ -10,199 +10,135 @@ Let's build a computer, Ethan!
 > |Thermal Performance| Relatively low/Good efficiency| medium | low |
 > |Price| medium high | medium | medium low|
 
-***
 * Motherboard/Mainboard: ASUS B650E-E TUF Gaming Wifi AMD AM5 ATX Motherboard
 > * DDR5-4800, 5200, 5000
 > * 4 x 288 pin DIMM
 
-
+***
 * Micro center AMD Custom PC builder <a href="https://www.microcenter.com/site/content/custom-pc-builder-amd.aspx?k=1763609938557" target="_blank">[Link]</a>
 
-* Recommendation from ChatGPT for PSU, case..etc
-지금 보는 부품들이 이미 하이엔드 끝판왕 조합이라, 케이스/파워만 잘 골라주면 진짜 멋진 빌드 나올 것 같아 👍
+***
+Recommendation from ChatGPT for PSU, case..etc
+좋아, 이제 최종 CPU = Ryzen 7 7800X3D로 확정이면
+지금 네가 고른 나머지 부품들이랑 잘 맞는 케이스 + 파워 + 쿨러/기타를 다시 정리해볼게.
 
-먼저 마이크로센터에서 바로 살 수 있는 후보들부터 한 번에 보여줄게.
+* **현재 구성:**
 
-**1. 파워서플라이(PSU) – 9800X3D + RTX 5080 기준**
+CPU: Ryzen 7 7800X3D (120W TDP)
 
-Ryzen 7 9800X3D TDP: 120W
+MB: ASUS B650E-E TUF Gaming WiFi (ATX)
 
-RTX 5080 TGP: 360W, 권장 시스템 파워 850W
+RAM: Crucial Pro DDR5-6000 32GB (2×16GB)
 
-→ 실제 게이밍 시 전체 시스템 소비전력은 대략 650~700W 근처라
-좋은 850W 골드급 + ATX 3.0/3.1 + 12VHPWR(12V-2×6) 케이블이면 충분해.
+GPU: PNY RTX 5080 OC Triple Fan 16GB GDDR7 (길이 328mm, 360W TGP, 권장 PSU 850W)
 
-내가 고르는 추천 3개 (전부 마이크로센터)
+SSD: Samsung 990 PRO 2TB NVMe
 
-Corsair RM850x SHIFT 850W 80+ Gold, ATX 3.0
+이 빌드는 전형적인 하이엔드 1440p/4K 게이밍 머신이라,
+케이스는 에어플로우, 파워는 850W 골드급 + ATX 3.x + 12VHPWR 로 가면 딱 좋아.
 
-측면에 커넥터가 있어서 케이블 꽂기 편함 (케이스에서 뒷면 열고 작업하기 좋아서 아들이랑 조립할 때도 편해)
 
-12VHPWR 케이블 포함 → RTX 5080 바로 연결 가능
+**1. 케이스 추천** (전부 Micro Center에서 쉽게 삼)
+✅ 1순위: Lian Li Lancool 216 (ATX 미들타워)
 
-골드 효율, 조용한 팬, 10년 보증급 라인
+>GPU 길이 최대 392mm 지원 → RTX 5080 (328mm) 여유 있게 들어감.
+>전면 160mm 대형 팬 2개 + 후면 140mm 기본 장착 → 에어플로우 매우 좋음.
+>상단에 3×120mm 또는 2×140mm / 360mm 수랭 라디 장착 가능 → 나중에 수랭 달기도 좋음.
+>내부 공간 넉넉해서 ATX 보드 850W 파워 3슬롯짜리 5080 전부 조립하면서도 손 넣을 자리 많음.
+>성능/가격/조립 편의까지 생각하면 7800X3D + RTX 5080 빌드에 가장 잘 맞는 케이스.
 
-Corsair RMe Series RM850e 850W 80+ Gold, ATX 3.1
+>🟦 대안 1: Fractal Design Pop Air RGB
+>전면 메쉬 + 120mm RGB 팬 기본 3개 
+>디자인 깔끔하고 조립 쉬움
+>GPU 길이 405mm 이상 지원해서 3팬 5080 여유.
 
-최신 ATX 3.1 규격 + 12VHPWR 지원
+>🟧 대안 2: Fractal Design North (White/Oak)
+>전면 우드 패널 + 메쉬, 진짜 거실/책상에 두면 인테리어용
+>GPU 355mm까지 지원(전면 수랭 없을 때) → RTX 5080 328mm OK.
+>통풍도 준수하지만, 순수 쿨링 성능은 Lancool 216이 조금 더 유리.
 
-RMx보다 살짝 아래 라인이지만 게이밍용으론 충분히 고급
+**2. 파워서플라이 (PSU)** – 850W 골드, ATX 3.x
 
-Seasonic CORE GX-850 80+ Gold Fully Modular
+>RTX 5080은 TGP 360W, 권장 PSU 850W라 되어 있고, Corsair도 5080용으로 RM850x를 추천하고 있어.
+>7800X3D는 TDP 120W지만 실제 게임 중에는 60–90W 정도 쓰는 경우가 많아서,
+>전체 시스템 풀로드 잡아도 850W면 충분해.
 
-시소닉은 파워 쪽 레전드 브랜드
+✅ 1순위: Corsair RM850x SHIFT 850W Gold, ATX 3.0
 
-완전 모듈러, 골드 효율, ATX 3.1 대응 모델
+>측면에 케이블 단자가 있어서 케이스 뒷면 열고 꽂기 매우 편함 (케이블 정리하기 좋음).
+>80+ Gold, ATX 3.0, 12VHPWR 케이블 포함 → RTX 5080에 바로 연결.
+>팬 조용, 품질/리뷰도 좋음.
 
-👉 정리:
+>🟦 대안 1: Corsair RM850e 850W Gold, ATX 3.1
+>최신 ATX 3.1 규격, 완전 모듈러, 12VHPWR 지원.
+>SHIFT처럼 측면 포트는 아니고, 전통적인 뒤쪽 포트 배치.
+>가격이 SHIFT보다 약간 싸면 이쪽도 충분히 좋은 선택.
 
-그냥 “좋은 거 하나” 고르라면 RM850x SHIFT 추천
+>🟧 대안 2: Corsair RM850x (표준형, ATX 3.1 호환판)
+>Corsair에서 5080용으로 직접 추천하는 모델.
+>클래식한 검증된 라인업, 리뷰 많고 안정성 좋음.
+>결론: 마이크로센터 매장 가서 RM850x SHIFT가 적당한 가격이면 그걸 1순위,
+>아니면 RM850e / 일반 RM850x 중 세일/재고 좋은 걸로 집으면 됨.
 
-세일 상황 봐서 RM850e / Seasonic CORE GX-850 중 더 싼 쪽 집어도 전혀 문제 없음
+**3. CPU 쿨러** (필수!) – 7800X3D용
+>중요: 7800X3D는 쿨러 미포함이라, 쿨러를 반드시 따로 사야 해.
 
-**2. 케이스 – ATX + 큰 3팬 5080 + 좋은 통풍**
+>✅ 가성비 공랭 1순위: Thermalright Peerless Assassin 120 SE ARGB
+>듀얼 타워 + 듀얼 120mm 팬 구조
+>가격은 5만원대인데, 성능은 Noctua NH-D15에 근접하는 수준으로 많이 비교됨.
+>7800X3D 120W TDP 충분히 커버, 게임 중 온도/소음 모두 만족스러울 것.
 
-지금 조합이 9800X3D(120W) + 360W급 GPU라서
-전면 메쉬 + 기본팬 여러 개 달린 에어플로우 케이스가 좋음.
+>🟦 좀 더 감성/수랭 원하면: Lian Li Galahad II Trinity 360 AIO
+>360mm 라디 + ARGB 팬, 상단 360 라디 지원 케이스(Lancool 216/Pop Air 등)에 잘 맞음.
+>수랭이라 케이스 내부가 시원하고, RGB 연출도 좋음.
+>가격은 공랭보다 비싸지만, 상급 하이엔드 빌드 느낌 잘 살려줌.
 
-1) Lian Li Lancool 216 (강력 추천)
+**4. 그 외에 “이것만 더 있으면 완성” 목록**
 
-전면 올메쉬 + 160mm 대형 팬 2개 기본 + 후면 140mm
+>**추가 케이스 팬** (선택)
+>Lancool 216 / Pop Air / North 모두 기본 팬이 꽤 있어서 굳이 추가 안 해도 되지만,
+>상단 배기 2×120mm 정도 더 달면 열 배출이 더 안정적.
 
-ATX 메인보드 + 긴 3팬 GPU(40cm 근처까지) 다 들어감
+>**추가 저장 장치** (나중에)
+>990 PRO 2TB로 시작 → OS + 자주 하는 게임.
+>나중에 게임/데이터 많아지면 2TB NVMe 하나 더 or 4–8TB HDD 추가.
 
-상단에 360mm 수랭도 장착 가능
+>**서지 프로텍터 멀티탭**
+>이 급 PC면 서지 보호 들어간 멀티탭 하나는 꼭 추천.
+>모니터 + 본체 + 스피커/충전기까지 같이 연결.
 
-가격도 Micro Center에서 11x불 수준이라 가성비 좋음
+>**윈도우 라이선스**
+>나중에 온라인으로 키만 구매 후 설치해도 됨.
 
-“성능/조립 편의/가격” 밸런스 생각하면 이 빌드엔 Lancool 216이 딱이야.
+>**조립 도구**
+>자석 십자 드라이버
+>케이블 타이 (케이블 정리용)
+>써멀구리스는 Peerless Assassin / Galahad에 기본 포함이라 추가 안 사도 됨.
 
-2) Lian Li Lancool 217 (조금 더 감성 + 팬 5개)
+***
+### 5. 요약** – 네 빌드에 맞는 최종 추천 세트
 
-전면에 리얼 우드 포인트 들어간 예쁜 케이스
+**최종 빌드 (Micro Center 버전):**
 
-팬이 기본 5개(전면+하단+후면) 달려 있어서 별도 팬 추가 거의 필요 없음
+>**CPU: Ryzen 7 7800X3D**
 
-통풍도 좋아서 9800X3D + 5080 조합 충분히 커버
+>**MB: ASUS B650E-E TUF Gaming WiFi AM5**
 
-3) Fractal Pop Air RGB / Pop XL Air RGB (깔끔 + RGB)
+>**RAM: Crucial Pro DDR5-6000 32GB**
 
-전면 메쉬 + RGB 팬 기본 3개 이상
+>**GPU: PNY RTX 5080 OC Triple Fan 16GB GDDR7**
 
-내부 공간 넉넉, 조립 쉬움
-
-Pop Air는 일반 미들타워, Pop XL은 좀 더 큰 버전
-
-4) Fractal North (디자인 신경 많이 쓰면)
-
-전면 우드 패널 + 블랙 메쉬라서 거실/책상에 두면 진짜 예쁨
-
-통풍도 괜찮고 3팬 GPU도 수용 가능
-
-다만 위의 Lancool 216/217보다 쿨링 성능은 살짝 뒤, 대신 감성 + 마감이 좋음
-
-**3. CPU 쿨러 (필수!)**
-
-중요: 9800X3D는 쿨러가 동봉되지 않은 박스야.
-꼭 따로 쿨러를 사야 함.
-
-공랭 추천
-
-Noctua NH-D15 chromax.black
-
-공랭 끝판왕급 성능 + 매우 조용
-
-키가 꽤 높아서 (165mm) 케이스 호환만 확인하면 됨 (Lancool 216/217, Pop Air 다 들어감)
-
-Thermalright Peerless Assassin 120 SE (ARGB 버전)
-
-가격은 5만원대인데 성능은 NH-D15 거의 근접하는 가성비 깡패
-
-ARGB 팬이라 RGB도 살짝 들어감
-
-9800X3D 120W TDP 충분히 커버
-
-예산·성능 타협 없이 가려면 NH-D15,
-가성비 + 충분한 쿨링이면 Peerless Assassin 120 SE 추천.
-
-수랭이 좋다면
-
-Lian Li Galahad II Trinity 360 / SL-INF 360
-
-360mm 라디 + ARGB 팬, 디자인 깔끔
-
-상단에 360mm 올릴 수 있는 케이스(Lancool 216/217 등)랑 잘 어울림
-
-조용하고 온도 잘 잡고, RGB도 화려
-
-4. 그 밖에 꼭/있으면 좋은 것들
-
-추가 저장장치
-
-지금 990 PRO 2TB면 당장은 충분.
-
-나중에 게임 많이 깔리면 다음 중 하나 추가 가능:
-
-두 번째 NVMe (같은 990 PRO / 990 EVO Plus 등)
-
-혹은 4~8TB SATA HDD (저장용)
-
-**케이스 팬**
-
-Lancool 216/217, Pop Air, North 같은 케이스는 기본팬이 많아서
-별도 팬 추가 없이도 충분.
-
-그래도 상단 배기팬 2개 정도 더 달고 싶으면,
-120/140mm PWM 팬 2개 정도 Micro Center에서 같이 가져와도 좋음.
-
-**윈도우 라이선스**
-
-Micro Center에서 Windows 11 Home/Pro USB 패키지 팔고 있고,
-
-아니면 나중에 온라인으로 키만 사서 설치해도 됨.
-
-**서지 프로텍터 / 멀티탭**
-
-9800X3D + 5080 빌드니 서지 보호 있는 멀티탭 하나는 꼭 추천.
-
-모니터, PC, 스피커 다 같이 연결.
-
-조립용 도구
-
-자석 십자 드라이버 하나
-
-필요하면 소형 플라스틱 타이(케이블 정리용)
-
-써멀구리스는 Noctua/Peerless 같은 쿨러에 기본 포함이라 따로 안 사도 대부분 OK.
-
-**5. 실제로 내가 추천하는 “마이크로센터 풀 세트”**
-
-지금 네가 고른 부품 기준으로,
-Micro Center에서 이렇게 집어오면 딱 맞을 거야:
-
-CPU: Ryzen 7 9800X3D
-
-MB: ASUS B650E-E TUF Gaming WiFi
-
-RAM: Crucial Pro DDR5-6000 32GB
-
-GPU: PNY RTX 5080 OC Triple Fan 16GB GDDR7
-
-SSD: Samsung 990 PRO 2TB
+>**SSD: Samsung 990 PRO 2TB**
 
 여기에:
+>**케이스 → Lian Li Lancool 216 (1순위)** or Fractal Pop Air / North
 
-케이스: Lian Li Lancool 216 (또는 217 / Pop Air / North 중 취향대로)
+>**파워 → Corsair RM850x SHIFT** or RM850e / RM850x (전부 850W Gold, ATX 3.x)
 
-파워: Corsair RM850x SHIFT 850W (또는 RM850e / Seasonic CORE GX-850)
+>**쿨러 → Thermalright Peerless Assassin 120 SE ARGB**
+(혹은 Lian Li Galahad II 360 수랭)
 
-쿨러: Thermalright Peerless Assassin 120 SE ARGB
-(혹은 Noctua NH-D15 / Lian Li Galahad II 360)
-
-이 조합이면 1440p 165Hz 게이밍 + 작업까지 다 커버하는 진짜 괴물 피시야 😄
-
-
-
+이렇게 맞추면 1440p 165Hz는 물론, 4K까지도 몇 년은 걱정 없는 괴물 PC야.
 
 
 
